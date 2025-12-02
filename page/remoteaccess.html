@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navis Arca</title>
+  <link rel="icon" type="image/png" href="../asset/final.png">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- External Css Linking -->
+  <link rel="stylesheet" type="text/css" href="./style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="logo"><img src="../asset/final.png" alt="Logo"></div>
+    <ul>
+      <li><a href="../index.html/#solutions">Solutions</a></li>
+      <li><a href="../index.html/#about">About Us</a></li>
+      <li><a href="../index.html/#features">Features</a></li>
+      <li><a href="../index.html/#">Blog</a></li>
+      <li><a href="../index.html/#contact">Contact</a></li>
+    </ul>
+    <div class="buttons">
+      <button class="btn" onclick="window.location.href='../index.html/#contact'">Request Demo</button>
+      <button class="btn-blue" onclick="window.location.href='tel:+91'">Talk to Expert</button>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== SIDEBAR ===== -->
+  <div class="sidebar" id="sidebar">
+    <button class="close-btn" id="closeBtn">✖</button>
+    <a href="../index.html/#solutions">Solutions</a>
+    <a href="../index.html/#about">About Us</a>
+    <a href="../index.html/#features">Features</a>
+    <a href="../index.html/#">Blog</a>
+    <a href="../index.html/#contact">Contact</a>
+    <button class="btn" onclick="window.location.href='../index.html/#contact'">Request Demo</button>
+    <button class="btn-blue" onclick="window.location.href='tel:+91'">Talk to Expert</button>
+  </div>
+
+  <!-- video -->
+   <div class="main-body">
+    <p class="main-p">Remote Access Control</p>
+    <video src="#" poster="./dd.png"></video>
+    <div>
+    <h2>Heading</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam id mollitia neque aperiam magni! Nulla magnam sed suscipit, at quos voluptates cumque sapiente ipsum minima officiis, veritatis ad similique dolores.</p>
+    </div>
+    </div>
+
+<!-- footer starts here -->
+
+<footer>
+  <div class="footer-container">
+
+    <!-- Left Section -->
+    <div class="footer-left">
+      <h3>Security & Compliance</h3>
+      <p>
+        End-to-end TLS/mTLS encryption, role-based access controls, and certified alignment 
+        with IMO, CIS, NIST, and ISO 27001 frameworks.
+      </p>
+
+      <div class="footer-logo">
+        <img src="../asset/final.png" alt="Navis Arca Logo">
+  
+      </div>
+
+      <!-- Social Icons -->
+      <div class="social-icons">
+        <a href="#"><img src="../asset/x.png"></a>
+        <a href="#"><img src="../asset/li.png"></a>
+        <a href="#"><img src="../asset/f.png"></a>
+        <a href="#"><img src="../asset/y.png"></a>
+        <a href="#"><img src="../asset/i.png"></a>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="footer-right">
+      <div class="footer-links">
+        <a href="../">Solutions</a>
+        <a href="../">About Us</a>
+        <a href="../">Features</a>
+        <a href="../">Blog</a>
+        <a href="../">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    © 2025 Navis Arca. Powered by Necurity Solutions. All rights reserved.
+  </div>
+</footer>
+
+
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+  const sidebar = document.querySelector('.sidebar');
+  const overlay = document.querySelector('.overlay');
+  const closeBtn = document.querySelector('.close-btn');
+  const sidebarLinks = document.querySelectorAll('.sidebar a');
+
+  // Open sidebar
+  hamburger.addEventListener('click', () => {
+    sidebar.classList.add('active');
+    overlay.classList.add('active');
+  });
+
+  // Close sidebar
+  closeBtn.addEventListener('click', () => {
+    sidebar.classList.remove('active');
+    overlay.classList.remove('active');
+  });
+
+  overlay.addEventListener('click', () => {
+    sidebar.classList.remove('active');
+    overlay.classList.remove('active');
+  });
+
+  // ✅ Close sidebar when clicking any link
+  sidebarLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      sidebar.classList.remove('active');
+      overlay.classList.remove('active');
+    });
+  });
+</script>
+</body>
+</html>
